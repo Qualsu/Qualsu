@@ -27,18 +27,11 @@ export const projects = {
         },
         {
             title: "Qual Cloud",
-            description: "Файловое хранилище, форк KenyCloud",
+            description: "Облачное файловое хранилище",
             image: images.PREVIEW.QUALCLOUD,
             link: links.QUALCLOUD,
             logo: images.LOGO.QUALCLOUD
         },
-        {
-            title: "Q.AI",
-            description: "Чат-бот с собственными ИИ-моделями",
-            image: images.PREVIEW.QAI,
-            link: links.QAI,
-            logo: images.LOGO.QAI
-        }
     ],
     TOOLS: [
         {
@@ -71,13 +64,13 @@ export const projects = {
             link: pages.ROOT,
             logo: images.LOGO.MEDIA
         },
-        {
-            title: "Abaut",
-            description: "link-in-bio сервис",
-            image: images.PREVIEW.ABAUT,
-            link: pages.ROOT,
-            logo: images.LOGO.ABAUT
-        }
+        // {
+        //     title: "Abaut",
+        //     description: "link-in-bio сервис",
+        //     image: images.PREVIEW.ABAUT,
+        //     link: pages.ROOT,
+        //     logo: images.LOGO.ABAUT
+        // }
     ],
     ARCHIVE: [
         {
