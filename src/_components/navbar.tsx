@@ -7,15 +7,15 @@ export default function Navbar() {
 
     return (
         <>
-            <header className="fixed top-0 left-0 right-0 z-50">
+            <header className="page-intro fixed top-0 left-0 right-0 z-50">
                 <nav className="relative px-4 pt-3 sm:px-6 md:px-8 lg:px-10">
                     <div className="surface-panel mx-auto flex max-w-full items-center justify-between rounded-2xl px-4 py-3 sm:px-5 sm:py-4">
-                    <a href={pages.HOME}>
+                    <a href={pages.HOME} className="intro-item">
                         <img src={images.LOGO.QUALSU_TEXT} alt="Qualsu logo" className="h-8 opacity-95 transition-opacity duration-200 hover:opacity-100" />
                     </a>
 
                     <button
-                        className="flex h-10 w-10 flex-col items-center justify-center space-y-1 rounded-full border border-white/10 bg-white/[0.04] transition-colors duration-200 hover:bg-white/[0.08] md:hidden"
+                        className="intro-item [--intro-start:65ms] flex h-10 w-10 flex-col items-center justify-center space-y-1 rounded-full border border-white/10 bg-white/[0.04] transition-colors duration-200 hover:bg-white/[0.08] md:hidden"
                         onClick={() => setIsOpen(!isOpen)}
                     >
                         <span className={`block w-6 h-0.5 bg-white transition-all ${isOpen ? 'rotate-45 translate-y-1.5' : ''}`}></span>
@@ -23,7 +23,7 @@ export default function Navbar() {
                         <span className={`block w-6 h-0.5 bg-white transition-all ${isOpen ? '-rotate-45 -translate-y-1.5' : ''}`}></span>
                     </button>
 
-                    <div className="hidden items-center gap-2 md:flex">
+                    <div className="intro-sequence [--intro-start:65ms] hidden items-center gap-2 md:flex">
                         <a href={pages.ABOUT} className="nav-link">О нас</a>
                         <a href={pages.QUAL_ID} className="nav-link">Qual ID</a>
                         <a href={pages.PROJECTS} className="nav-link">Проекты</a>

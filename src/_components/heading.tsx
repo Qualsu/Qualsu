@@ -9,15 +9,15 @@ export default function Heading() {
             <img 
                 src={images.LOGO.QUALSU}
                 alt="Logo" 
-                className="relative mx-auto w-full max-w-[280px] drop-shadow-[0_18px_45px_rgba(0,0,0,0.35)] sm:max-w-[400px] md:max-w-[500px] lg:max-w-[700px]"
+                className="intro-item relative mx-auto w-full max-w-[280px] drop-shadow-[0_18px_45px_rgba(0,0,0,0.35)] sm:max-w-[400px] md:max-w-[500px] lg:max-w-[700px]"
             />
             
 
-            <h1 className="relative mx-auto mt-6 max-w-4xl px-2 text-center text-2xl leading-tight sm:mt-8 sm:text-3xl md:text-4xl lg:text-5xl">
+            <h1 className="intro-item [--intro-start:80ms] relative mx-auto mt-6 max-w-4xl px-2 text-center text-2xl leading-tight sm:mt-8 sm:text-3xl md:text-4xl lg:text-5xl">
                 Кодим так, что Интернет плачет
             </h1>
 
-            <div className="relative mt-8 flex w-full flex-col items-center justify-center gap-4 sm:w-auto sm:flex-row">
+            <div className="intro-sequence [--intro-start:125ms] relative mt-8 flex w-full flex-col items-center justify-center gap-4 sm:w-auto sm:flex-row">
                 <a 
                     href={links.GITHUB_QUALSU}
                     className="primary-button w-full gap-3 sm:w-auto"

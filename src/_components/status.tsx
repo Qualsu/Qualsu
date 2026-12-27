@@ -10,7 +10,7 @@ export default function Status() {
 
       <div className="relative z-10 flex flex-col items-start justify-between gap-6 lg:flex-row lg:items-center">
         <div className="flex flex-col items-start gap-4">
-          <div className="flex flex-col gap-2.5">
+          <div className="intro-sequence flex flex-col gap-2.5">
             <img 
               src={images.LOGO.STATUS} 
               className="w-full max-w-[500px] object-contain" 
@@ -27,7 +27,7 @@ export default function Status() {
           href={links.STATUS} 
           target="_blank" 
           rel="noopener noreferrer" 
-          className="w-full lg:w-auto shrink-0"
+          className="intro-item [--intro-start:100ms] w-full lg:w-auto shrink-0"
         >
           <button className="primary-button group w-full lg:w-auto flex items-center justify-center gap-3 px-7 py-3 text-base sm:text-lg transition-all duration-300 hover:border-emerald-500/40 hover:shadow-[0_0_30px_rgba(5,219,112,0.15)]">
             <span>Проверить статус</span>

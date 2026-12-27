@@ -61,6 +61,51 @@ body::after {
   min-height: 100vh;
 }
 
+@media (prefers-reduced-motion: no-preference) {
+  .page-intro,
+  .section-shell {
+    animation: page-intro 420ms ease-out;
+  }
+
+  .intro-item,
+  .intro-sequence > * {
+    --intro-step: 0ms;
+    animation: intro-item 320ms ease-out backwards;
+    animation-delay: calc(var(--intro-start, 30ms) + var(--intro-step));
+  }
+
+  .intro-sequence > :nth-child(2) {
+    --intro-step: 35ms;
+  }
+
+  .intro-sequence > :nth-child(3) {
+    --intro-step: 70ms;
+  }
+
+  .intro-sequence > :nth-child(n + 4) {
+    --intro-step: 105ms;
+  }
+
+  @keyframes intro-item {
+    from {
+      opacity: 0;
+      transform: translateY(4px);
+    }
+  }
+
+  @keyframes page-intro {
+    from {
+      opacity: 0;
+      transform: translateY(8px);
+    }
+
+    to {
+      opacity: 1;
+      transform: translateY(0);
+    }
+  }
+}
+
 .surface-panel {
   border: 1px solid rgba(255, 255, 255, 0.1);
   background: rgba(255, 255, 255, 0.05);

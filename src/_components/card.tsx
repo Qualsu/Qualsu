@@ -12,7 +12,7 @@ export function ProjectCard({ title, description, image, link, logo, titleClass,
             <div className="absolute inset-0 bg-gradient-to-b from-black/20 via-black/45 to-black/80"></div>
 
             <div className="relative flex flex-1 flex-col gap-6 p-6 sm:p-7">
-                <div className="flex flex-col gap-4">
+                <div className="intro-sequence [--intro-start:115ms] flex flex-col gap-4">
                     <img src={logo} alt="Logo" className={`${logoClass} h-16 object-contain sm:h-22`}/>
                     <h2 className={`text-2xl font-bold tracking-tight sm:text-3xl ${titleClass}`}>
                         {freaze && <span className="mr-1 text-cyan-300 hover:cursor-default" title="Проект заморожен">❄</span>}
@@ -21,7 +21,7 @@ export function ProjectCard({ title, description, image, link, logo, titleClass,
                     <p className="text-base text-white/80 sm:text-lg">{description}</p>
                 </div>
 
-                <div className="mt-auto">
+                <div className="intro-item [--intro-start:220ms] mt-auto">
                     {buttonDisabled ? (
                         <button disabled className={`${buttonClass} cursor-not-allowed opacity-50`}>
                             {buttonText}
