@@ -1,5 +1,3 @@
-import Archive from './_components/archive'
-import Develop from './_components/develop'
 import Footer from './_components/footer'
 import Heading from './_components/heading'
 import Navbar from './_components/navbar'
@@ -18,8 +16,7 @@ export default function App() {
       </div>
       <QualID/>
       <Project/>
-      <Develop/>
-      <Archive/>
+      {/* <Archive/> */}
       <Status/>
       <Footer/>
     </div>

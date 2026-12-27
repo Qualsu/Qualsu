@@ -1,20 +1,15 @@
 import { images } from "../config/routing/images.route";
 import { links } from "../config/routing/links.route";
+import { pages } from "../config/routing/pages.rourte";
 
 export default function Status() {
   return (
-    <section className="section-shell relative overflow-hidden my-8 sm:my-10">
+    <section className="section-shell relative overflow-hidden my-8 sm:my-10" id={pages.IDS.STATUS}>
       <div className="pointer-events-none absolute -right-16 -top-16 h-56 w-56 rounded-full bg-emerald-500/10 blur-3xl" />
       <div className="pointer-events-none absolute -left-16 -bottom-16 h-56 w-56 rounded-full bg-[#8365FF]/10 blur-3xl" />
 
       <div className="relative z-10 flex flex-col items-start justify-between gap-6 lg:flex-row lg:items-center">
         <div className="flex flex-col items-start gap-4">
-          <div className="flex flex-wrap items-center gap-2.5">
-            <span className="rounded-full border border-white/10 bg-white/[0.04] px-3 py-1 text-xs uppercase tracking-[0.2em] text-white/50">
-              Monitoring
-            </span>
-          </div>
-
           <div className="flex flex-col gap-2.5">
             <img 
               src={images.LOGO.STATUS} 
@@ -23,7 +18,7 @@ export default function Status() {
             />
             <p className="max-w-2xl text-sm leading-relaxed text-white/70 sm:text-base">
               Недоступен сервис? Проверь актуальное состояние всех серверов на{" "}
-              <span className="font-semibold text-white">status.qualsu.ru</span>
+              <span className="font-semibold text-white">status.qual.su</span>
             </p>
           </div>
         </div>
