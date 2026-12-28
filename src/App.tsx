@@ -16,7 +16,6 @@ export default function App() {
       </div>
       <QualID/>
       <Project/>
-      {/* <Archive/> */}
       <Status/>
       <Footer/>
     </div>

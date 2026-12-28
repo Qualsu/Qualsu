@@ -54,19 +54,12 @@ export default function Navbar() {
                         >
                             Проекты
                         </a>
-                        <a 
-                            href={pages.DEVELOPMENT} 
-                            className="rounded-xl border-b border-white/10 px-4 py-4 transition-colors hover:bg-white/10"
-                            onClick={() => setIsOpen(false)}
-                        >
-                            В разработке
-                        </a>
-                        <a 
-                            href={pages.ARCHIVE} 
+                        <a
+                            href={pages.STATUS}
                             className="rounded-xl px-4 py-4 transition-colors hover:bg-white/10"
                             onClick={() => setIsOpen(false)}
                         >
-                            Архив
+                            Status
                         </a>
                     </div>
                 </div>

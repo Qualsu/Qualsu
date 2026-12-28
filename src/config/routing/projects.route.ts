@@ -63,52 +63,6 @@ export const projects = {
             image: images.PREVIEW.MEDIA,
             link: pages.ROOT,
             logo: images.LOGO.MEDIA
-        },
-        // {
-        //     title: "Abaut",
-        //     description: "link-in-bio сервис",
-        //     image: images.PREVIEW.ABAUT,
-        //     link: pages.ROOT,
-        //     logo: images.LOGO.ABAUT
-        // }
-    ],
-    ARCHIVE: [
-        {
-            title: "KenyCloud",
-            description: "Файловое хранилище",
-            image: images.PREVIEW.KENYCLOUD,
-            link: links.KENYCLOUD,
-            logo: images.LOGO.KENYCLOUD
-        },
-        {
-            title: "Notter Code",
-            description: "Браузерный редактор кода",
-            image: images.PREVIEW.CODE,
-            link: links.CODE_NOTTER,
-            logo: images.LOGO.CODE
-        },
-        {
-            title: "Voicy",
-            description: "Discord радио-бот",
-            image: images.PREVIEW.VOICY,
-            link: links.VOICY_DISCORD,
-            logo: images.LOGO.VOICY,
-        },
-        {
-            title: "BGDPS GlobalList",
-            description: "Сайт с списками уровней для GDPS",
-            image: images.PREVIEW.BGDPS,
-            link: links.BGDPS,
-            logo: images.LOGO.BGDPS
-        }
-    ],
-    ARCHIVE_IDEAS: [
-        {
-            title: "Voicy (Unison)",
-            description: "Клиент для Spotify",
-            image: images.PREVIEW.UNISON,
-            link: pages.ROOT,
-            logo: images.LOGO.UNISON,
         }
     ]
 }

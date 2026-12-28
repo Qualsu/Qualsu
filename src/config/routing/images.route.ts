@@ -18,7 +18,7 @@ export const images = {
         VOICY: "/preview/voicy.png",
         OMI: "/preview/omi.png",
         BGDPS: "/preview/bgdps.png",
-        MEDIA: "/preview/media.png",
+        MEDIA: "/preview/media-v3.png",
         ABAUT: "/preview/abaut.png"
     },
     LOGO: {
