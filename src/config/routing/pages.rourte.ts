@@ -4,14 +4,12 @@ export const pages = {
     ABOUT: "#about",
     QUAL_ID: "#qual-id",
     PROJECTS: "#projects",
-    DEVELOPMENT: "#development",
-    ARCHIVE: "#archive",
+    STATUS: "#status",
     IDS: {
         HOME: "home",
         ABOUT: "about",
         QUAL_ID: "qual-id",
         PROJECTS: "projects",
-        DEVELOPMENT: "development",
-        ARCHIVE: "archive"
+        STATUS: "status"
     }
 }
