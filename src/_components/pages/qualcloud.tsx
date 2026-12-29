@@ -9,7 +9,7 @@ export default function QualCloud() {
             title="QualCloud"
             logo={images.LOGO.QUALCLOUD}
             description="Храните файлы в облаке и делитесь ими по ссылке с любого устройства."
-            background="from-[#0d0b18] to-[#17132b]"
+            background="from-[#30264a] via-[#17132b] to-[#0d0b18]"
             website={links.QUALCLOUD}
         >
             <div className="flex min-w-0 flex-1 justify-center">

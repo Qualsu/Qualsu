@@ -22,7 +22,7 @@ export default function InAPI() {
             title="InAPI"
             logo={images.LOGO.INAPI}
             description="Библиотека для создания HTTP-серверов на C++ с синтаксисом в стиле FastAPI."
-            background="from-[#09110c] to-[#132319]"
+            background="from-[#25432f] via-[#132319] to-[#09110c]"
             github={links.INAPI}
         >
             <CodePreview file="main.cpp" code={code}>

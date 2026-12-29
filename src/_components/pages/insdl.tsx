@@ -25,7 +25,7 @@ export default function InSDL() {
             title="InSDL"
             logo={images.LOGO.INSDL}
             description="Фреймворк на C++ для создания игр и графических приложений на SDL3."
-            background="from-[#150a10] to-[#260f1b]"
+            background="from-[#482237] via-[#260f1b] to-[#150a10]"
             github={links.INSDL}
         >
             <CodePreview file="main.cpp" code={code}>

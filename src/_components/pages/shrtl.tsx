@@ -9,7 +9,7 @@ export default function Shrtl() {
             title="Shrtl://"
             logo={images.LOGO.SHRTL}
             description="Сокращайте длинные адреса и делитесь файлами по одной ссылке."
-            background="from-[#080e1c] to-[#101a30]"
+            background="from-[#203958] via-[#101a30] to-[#080e1c]"
             website={links.SHRTL}
         >
             <div className="flex min-w-0 flex-1 justify-center">

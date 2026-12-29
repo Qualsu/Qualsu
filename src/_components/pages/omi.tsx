@@ -19,7 +19,7 @@ export default function Omi() {
             title="Omi"
             logo={images.LOGO.OMI}
             description="Интерпретируемый язык программирования со встроенными тестами и линтером."
-            background="from-[#0f0a1e] to-[#1a1230]"
+            background="from-[#382756] via-[#1a1230] to-[#0f0a1e]"
             website={links.OMI}
             websiteLabel="Cайт"
             github={links.GITHUB_OMI}

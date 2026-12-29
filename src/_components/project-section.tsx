@@ -20,7 +20,7 @@ export default function ProjectSection({
     id, title, logo, description, background, website, websiteLabel = "Перейти", github, children
 }: ProjectSectionProps) {
     return (
-        <section id={id} className={`flex min-h-screen items-center bg-linear-to-br pt-24 pb-16 ${background}`}>
+        <section id={id} className={`flex min-h-screen items-center bg-radial-[at_75%_45%] pt-24 pb-16 ${background}`}>
             <div className="mx-auto flex w-5/6 items-center gap-12">
                 <div className="flex w-2/5 shrink-0 flex-col items-start gap-8">
                     <h2>
