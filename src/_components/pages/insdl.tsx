@@ -29,7 +29,7 @@ export default function InSDL() {
             github={links.INSDL}
         >
             <CodePreview file="main.cpp" code={code}>
-                <div className="-mt-[7em] w-1/2 self-end overflow-hidden rounded-xl text-sm">
+                <div className="-mt-[8em] w-1/2 max-w-[40dvh] self-end overflow-hidden rounded-xl text-sm">
                     <WindowBar title="CppDodge" />
                     <img src={images.PREVIEW.INSDL} alt="Кадр игры на InSDL" loading="lazy" className="w-full" />
                 </div>

@@ -33,10 +33,10 @@ type CodePreviewProps = {
 
 export default function CodePreview({ file, code, children }: CodePreviewProps) {
     return (
-        <div className="flex min-w-0 flex-1 flex-col font-mono text-[1.15vw]">
+        <div className="flex min-w-0 flex-1 flex-col font-mono text-[min(1.15vw,2dvh)]">
             <div className="w-11/12 overflow-hidden rounded-2xl bg-[#14141b]">
                 <WindowBar title={file} />
-                <pre className="p-8 leading-relaxed"><code>{highlight(code)}</code></pre>
+                <pre className="p-[min(2rem,4dvh)] leading-relaxed"><code>{highlight(code)}</code></pre>
             </div>
             {children}
         </div>

@@ -20,13 +20,13 @@ export default function ProjectSection({
     id, title, logo, description, background, website, websiteLabel = "Перейти", github, children
 }: ProjectSectionProps) {
     return (
-        <section id={id} className={`flex min-h-screen items-center bg-radial-[at_75%_45%] pt-24 pb-16 ${background}`}>
-            <div className="mx-auto flex w-5/6 items-center gap-12">
+        <section id={id} className={`flex min-h-screen items-center bg-radial-[at_75%_45%] pt-[clamp(5rem,13.4dvh,6rem)] pb-[min(4rem,8dvh)] ${background}`}>
+            <div className="mx-auto flex w-5/6 max-w-[150dvh] items-center gap-12">
                 <div className="flex w-2/5 shrink-0 flex-col items-start gap-8">
                     <h2>
-                        <img src={logo} alt={title} className="h-[5.5vw] w-full object-contain object-left" />
+                        <img src={logo} alt={title} className="h-[min(5.5vw,9.8dvh)] w-full object-contain object-left" />
                     </h2>
-                    <p className="text-[1.55vw] leading-snug text-balance text-white/80">{description}</p>
+                    <p className="text-[min(1.55vw,2.7dvh)] leading-snug text-balance text-white/80">{description}</p>
                     <div className="mt-2 flex flex-wrap gap-3">
                         {website && (
                             <a href={website} className={button}>
