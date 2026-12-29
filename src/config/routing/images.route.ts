@@ -1,8 +1,16 @@
 export const images = {
     BANNER: "/banner.png",
     ICON: {
-        GITHUB: "/icon/github.svg",
-        TELEGRAM: "/icon/telegram.svg"
+        GITHUB: "/logo/github.svg",
+        TELEGRAM: "/logo/telegram.svg",
+        NOTTER: "/icon/notter.png",
+        TODO: "/icon/todo.png",
+        MEDIA: "/icon/media.png",
+        QUALCLOUD: "/icon/qualcloud.png",
+        SHRTL: "/icon/shrtl.svg",
+        INAPI: "/icon/inapi.png",
+        INSDL: "/icon/insdl.png",
+        OMI: "/icon/omi.png"
     },
     PREVIEW: {
         NOTTER: "/preview/notter.png",
@@ -27,18 +35,18 @@ export const images = {
         QUALSU: "/logo.png",
         QUALSU_ICON: "/icon.png",
         QUALSU_TEXT: "/logo-text.png",
-        QUAL_ID: "/logo/qual_id.png",
+        QUAL_ID: "/logo/qualid.png",
         NOTTER: "/logo/notter.png",
         INSDL: "/logo/insdl.png",
         INAPI: "/logo/inapi.png",
-        SHRTL: "/logo/shrtl.svg",
+        SHRTL: "/logo/shrtl.png",
         TODO: "/logo/todo.png",
         UNISON: "/logo/unison.png",
         KENYCLOUD: "/logo/kenycloud.png",
         QUALCLOUD: "/logo/qualcloud.png",
         QAI: "/logo/qai.png",
         VOICY: "/logo/voicy.png",
-        OMI: "/logo/omi.png",
+        OMI: "/logo/Omi.png",
         BGDPS: "/logo/bgdps.png",
         MEDIA: "/logo/media.png",
         ABAUT: "/logo/abaut.png"
