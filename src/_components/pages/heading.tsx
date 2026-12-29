@@ -4,7 +4,7 @@ import { pages } from "../../config/routing/pages.rourte";
 
 export default function Heading() {
     return (
-        <section className="flex flex-col items-center justify-center h-screen" id={pages.IDS.ABOUT}>
+        <section className="flex flex-col items-center justify-center px-8 pt-24 pb-16 text-center" id={pages.IDS.ABOUT}>
             <img 
                 src={images.LOGO.QUALSU}
                 alt="Logo" 

@@ -9,11 +9,13 @@ import InAPI from './_components/pages/inapi'
 import InSDL from './_components/pages/insdl'
 import Omi from './_components/pages/omi'
 import Status from './_components/pages/status'
+import SectionNavigation from './_components/section-navigation'
 
 export default function App() {
   return (
     <>
       <Navbar/>
+      <SectionNavigation/>
       <main>
         <Heading/>
         <QualID/>

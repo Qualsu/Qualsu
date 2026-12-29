@@ -84,7 +84,6 @@ export default function Navbar() {
                 </nav>
             </header>
 
-            <div className="h-24"></div>
         </>
     );
 }
