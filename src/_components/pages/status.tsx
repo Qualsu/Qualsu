@@ -1,7 +1,7 @@
-import { images } from "../config/routing/images.route";
-import { links } from "../config/routing/links.route";
-import { pages } from "../config/routing/pages.rourte";
-import ProjectSection from "./project-section";
+import { images } from "../../config/routing/images.route";
+import { links } from "../../config/routing/links.route";
+import { pages } from "../../config/routing/pages.rourte";
+import ProjectSection from "../project-section";
 
 export default function Status() {
     return (

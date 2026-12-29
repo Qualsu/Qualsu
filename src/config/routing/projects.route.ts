@@ -1,6 +1,7 @@
 import { images } from "./images.route";
 import { links } from "./links.route";
 import type { ProjectCardProps } from "../types/components.types";
+import { pages } from "./pages.rourte";
 
 export const notterProjects: ProjectCardProps[] = [
     {
@@ -26,4 +27,13 @@ export const notterProjects: ProjectCardProps[] = [
         image: images.PREVIEW.MEDIA,
         action: "В разработке"
     }
+];
+
+export const projects = [
+    { title: 'Notter', icon: images.ICON.NOTTER, href: pages.PROJECTS },
+    { title: 'Qual Cloud', icon: images.ICON.QUALCLOUD, href: '#qualcloud' },
+    { title: 'shrtl://', icon: images.ICON.SHRTL, href: '#shrtl' },
+    { title: 'InAPI', icon: images.ICON.INAPI, href: '#inapi' },
+    { title: 'InSDL', icon: images.ICON.INSDL, href: '#insdl' },
+    { title: 'Omi', icon: images.ICON.OMI, href: '#omi' },
 ];

@@ -1,7 +1,7 @@
-import { images } from "../config/routing/images.route";
-import { pages } from "../config/routing/pages.rourte";
-import { notterProjects } from "../config/routing/projects.route";
-import { ProjectCard } from "./card";
+import { images } from "../../config/routing/images.route";
+import { pages } from "../../config/routing/pages.rourte";
+import { notterProjects } from "../../config/routing/projects.route";
+import { ProjectCard } from "../card";
 
 export default function Notter() {
     return (

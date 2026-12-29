@@ -1,7 +1,7 @@
 import { ArrowUpRight } from "lucide-react";
-import { images } from "../config/routing/images.route";
-import { links } from "../config/routing/links.route";
-import { pages } from "../config/routing/pages.rourte";
+import { images } from "../../config/routing/images.route";
+import { links } from "../../config/routing/links.route";
+import { pages } from "../../config/routing/pages.rourte";
 
 export default function QualID() {
     return (

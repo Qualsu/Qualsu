@@ -1,7 +1,7 @@
-import { images } from "../config/routing/images.route";
-import { links } from "../config/routing/links.route";
-import ProjectSection from "./project-section";
-import CodePreview from "./code-preview";
+import { images } from "../../config/routing/images.route";
+import { links } from "../../config/routing/links.route";
+import ProjectSection from "../project-section";
+import CodePreview from "../code-preview";
 
 const code = `func factorial(n: int): int
     if n <= 1: return 1

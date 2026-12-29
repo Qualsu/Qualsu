@@ -1,5 +1,5 @@
-import { links } from "../config/routing/links.route";
-import { images } from "../config/routing/images.route";
+import { links } from "../../config/routing/links.route";
+import { images } from "../../config/routing/images.route";
 
 export default function Footer(){
     const currentYear = new Date().getFullYear();

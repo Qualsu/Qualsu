@@ -1,7 +1,7 @@
-import { images } from "../config/routing/images.route";
-import { links } from "../config/routing/links.route";
-import ProjectSection from "./project-section";
-import CodePreview, { WindowBar } from "./code-preview";
+import { images } from "../../config/routing/images.route";
+import { links } from "../../config/routing/links.route";
+import ProjectSection from "../project-section";
+import CodePreview, { WindowBar } from "../code-preview";
 
 const code = `#include <InSDL/InSDL.hpp>
 

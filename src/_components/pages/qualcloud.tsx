@@ -1,6 +1,6 @@
-import { images } from "../config/routing/images.route";
-import { links } from "../config/routing/links.route";
-import ProjectSection from "./project-section";
+import { images } from "../../config/routing/images.route";
+import { links } from "../../config/routing/links.route";
+import ProjectSection from "../project-section";
 
 export default function QualCloud() {
     return (
