@@ -25,7 +25,7 @@ export default function Omi() {
             github={links.GITHUB_OMI}
         >
             <CodePreview file="example.omi" code={code}>
-                <pre className="-mt-[3em] w-1/2 self-end rounded-xl bg-[#09090f] p-6 text-green-300">
+                <pre className="-mt-8 w-3/5 self-end overflow-x-auto rounded-xl bg-[#09090f] p-2 text-green-300 sm:w-1/2 sm:max-w-md sm:p-4 lg:-mt-12 xl:p-6">
                     {"$ omi run example.omi\n1\n2\n6\n24\n120\n720"}
                 </pre>
             </CodePreview>

@@ -12,8 +12,8 @@ export default function Shrtl() {
             background="from-[#203958] via-[#101a30] to-[#080e1c]"
             website={links.SHRTL}
         >
-            <div className="flex min-w-0 flex-1 justify-center">
-                <img src={images.PREVIEW.SHRTL} alt="Форма сокращения ссылки в Shrtl://" loading="lazy" className="w-5/6 rounded-3xl" />
+            <div className="flex w-full min-w-0 justify-center lg:flex-1">
+                <img src={images.PREVIEW.SHRTL} alt="Форма сокращения ссылки в Shrtl://" loading="lazy" width={1344} height={1060} className="w-full rounded-2xl lg:w-5/6 lg:rounded-3xl" />
             </div>
         </ProjectSection>
     );

@@ -37,3 +37,10 @@ export const projects = [
     { title: 'InSDL', icon: images.ICON.INSDL, href: '#insdl' },
     { title: 'Omi', icon: images.ICON.OMI, href: '#omi' },
 ];
+
+export const sections = [
+    { title: 'О нас', href: pages.ABOUT },
+    { title: 'Qual ID', href: pages.QUAL_ID },
+    ...projects,
+    { title: 'Status', href: pages.STATUS },
+];

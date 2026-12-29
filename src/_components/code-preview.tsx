@@ -14,13 +14,13 @@ function highlight(code: string) {
 
 export function WindowBar({ title }: { title: string }) {
     return (
-        <div className="relative flex items-center justify-center bg-[#222228] py-2 text-white/65">
-            <div className="absolute left-5 flex gap-2" aria-hidden="true">
-                <span className="size-3 rounded-full bg-red-400" />
-                <span className="size-3 rounded-full bg-amber-300" />
-                <span className="size-3 rounded-full bg-green-400" />
+        <div className="flex items-center gap-2 bg-[#222228] px-3 py-2 text-white/65 sm:gap-3">
+            <div className="flex shrink-0 gap-1.5 sm:gap-2" aria-hidden="true">
+                <span className="size-2.5 rounded-full bg-red-400 sm:size-3" />
+                <span className="size-2.5 rounded-full bg-amber-300 sm:size-3" />
+                <span className="size-2.5 rounded-full bg-green-400 sm:size-3" />
             </div>
-            {title}
+            <span className="flex-1 text-center">{title}</span>
         </div>
     );
 }
@@ -33,10 +33,10 @@ type CodePreviewProps = {
 
 export default function CodePreview({ file, code, children }: CodePreviewProps) {
     return (
-        <div className="flex min-w-0 flex-1 flex-col font-mono text-[min(1.15vw,2dvh)]">
+        <div className="flex w-full min-w-0 flex-col font-mono text-xs sm:text-sm lg:flex-1 xl:text-base">
             <div className="w-11/12 overflow-hidden rounded-2xl bg-[#14141b]">
                 <WindowBar title={file} />
-                <pre className="p-[min(2rem,4dvh)] leading-relaxed"><code>{highlight(code)}</code></pre>
+                <pre className="overflow-x-auto p-3 leading-relaxed sm:p-6 xl:p-8"><code>{highlight(code)}</code></pre>
             </div>
             {children}
         </div>

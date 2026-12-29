@@ -16,18 +16,20 @@ export default function App() {
     <>
       <Navbar/>
       <SectionNavigation/>
-      <main>
-        <Heading/>
-        <QualID/>
-        <Notter/>
-        <QualCloud/>
-        <Shrtl/>
-        <InAPI/>
-        <InSDL/>
-        <Omi/>
-        <Status/>
-      </main>
-      <Footer/>
+      <div id="slide-viewport" className="h-dvh snap-y snap-mandatory overflow-hidden overscroll-none scroll-smooth touch-pan-x touch-pinch-zoom motion-reduce:scroll-auto">
+        <main>
+          <Heading/>
+          <QualID/>
+          <Notter/>
+          <QualCloud/>
+          <Shrtl/>
+          <InAPI/>
+          <InSDL/>
+          <Omi/>
+          <Status/>
+        </main>
+        <Footer/>
+      </div>
     </>
   )
 }

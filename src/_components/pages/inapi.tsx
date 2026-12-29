@@ -26,7 +26,7 @@ export default function InAPI() {
             github={links.INAPI}
         >
             <CodePreview file="main.cpp" code={code}>
-                <img src={images.PREVIEW.INAPI} alt="Маршруты InAPI в Swagger UI" loading="lazy" className="-mt-[5em] w-1/2 self-end rounded-xl" />
+                <img src={images.PREVIEW.INAPI} alt="Маршруты InAPI в Swagger UI" loading="lazy" width={980} height={740} className="-mt-8 w-1/2 self-end rounded-xl sm:-mt-12 sm:max-w-md lg:-mt-16" />
             </CodePreview>
         </ProjectSection>
     );
