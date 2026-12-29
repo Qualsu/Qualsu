@@ -1,38 +1,25 @@
+import { ArrowUpRight, Ellipsis } from "lucide-react";
 import type { ProjectCardProps } from "../config/types/components.types";
 
-const buttonClass = "primary-button w-full";
+export function ProjectCard({ title, description, logo, image, link, action }: ProjectCardProps) {
+    const content = (
+        <>
+            <h3>
+                <img src={logo} alt={title} className="h-[3vw]" />
+            </h3>
+            <p className="my-5 text-[1.05vw] leading-snug text-white/80">{description}</p>
+            <img src={image} alt="" loading="lazy" className="mt-auto aspect-3/2 w-full rounded-xl object-cover object-top" />
+            <span className="mt-6 flex items-center justify-between text-[1.1vw] text-amber-200 transition-colors duration-300 group-hover:text-amber-300">
+                {action}
+                {link ? <ArrowUpRight aria-hidden="true" /> : <Ellipsis aria-hidden="true" />}
+            </span>
+        </>
+    );
 
-export function ProjectCard({ title, description, image, link, logo, titleClass, logoClass = "w-22", freaze = false, buttonDisabled = false, buttonText = "Перейти" }: ProjectCardProps) {
-    return (
-        <div className="group relative flex min-h-96 flex-col overflow-hidden rounded-3xl transition-transform duration-300 hover:-translate-y-1.5">
-            <div
-                className="absolute inset-0 bg-cover bg-center opacity-35 transition-transform duration-500 group-hover:scale-105"
-                style={{ backgroundImage: `url(${image})` }}
-            ></div>
-            <div className="absolute inset-0 bg-gradient-to-b from-black/20 via-black/45 to-black/80"></div>
-
-            <div className="relative flex flex-1 flex-col gap-6 p-7">
-                <div className="flex flex-col gap-4">
-                    <img src={logo} alt="Logo" className={`${logoClass} h-22 object-contain`}/>
-                    <h2 className={`text-3xl font-bold tracking-tight ${titleClass ?? ""}`}>
-                        {freaze && <span className="mr-1 text-cyan-300 cursor-default" title="Проект заморожен">❄</span>}
-                        {title}
-                    </h2>
-                    <p className="text-lg text-white/80">{description}</p>
-                </div>
-
-                <div className="mt-auto">
-                    {buttonDisabled ? (
-                        <button disabled className={`${buttonClass} cursor-not-allowed opacity-50`}>
-                            {buttonText}
-                        </button>
-                    ) : (
-                        <a href={link} className={buttonClass}>
-                            {buttonText}
-                        </a>
-                    )}
-                </div>
-            </div>
-        </div>
+    const card = "flex flex-col rounded-3xl bg-white/5 p-7";
+    return link ? (
+        <a href={link} className={`${card} group transition duration-300 ease-out hover:bg-white/10 motion-safe:hover:scale-102`}>{content}</a>
+    ) : (
+        <article className={`${card} opacity-60`}>{content}</article>
     );
 }

@@ -4,7 +4,7 @@ import { pages } from "../config/routing/pages.rourte";
 
 export default function Heading() {
     return (
-        <main className="flex flex-col items-center justify-center h-screen" id={pages.IDS.ABOUT}>
+        <section className="flex flex-col items-center justify-center h-screen" id={pages.IDS.ABOUT}>
             <img 
                 src={images.LOGO.QUALSU}
                 alt="Logo" 
@@ -40,6 +40,6 @@ export default function Heading() {
                     <span className="text-xl">Telegram</span>
                 </a>
             </div>
-        </main>
+        </section>
     )
 }

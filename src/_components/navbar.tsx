@@ -13,7 +13,7 @@ export default function Navbar() {
                     <div className="flex items-center gap-10">
                         <a href={pages.ABOUT}>О нас</a>
                         <a href={pages.QUAL_ID}>Qual ID</a>
-                        <a href={pages.QUAL_ID}>Проекты</a>
+                        <a href={pages.PROJECTS}>Проекты</a>
                         <a href={pages.STATUS}>Status</a>
                     </div>
                 </nav>
