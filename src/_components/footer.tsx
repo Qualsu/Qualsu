@@ -11,6 +11,7 @@ export default function Footer(){
                     <a href={links.QUALSU}>
                         <img src={images.LOGO.QUALSU} className="w-60" alt="Qualsu logo"/>
                     </a>
+                    <span className="block text-center text-sm text-white/50">© 2021-{currentYear} <a href={links.QUALSU} className="transition-colors hover:text-white">Qualsu</a></span>
                     <ul className="flex items-center gap-6 text-sm font-medium text-white/60">
                         <li>
                             <a href={links.FEEDBACK} target="_blank" className="transition-colors hover:text-white">Feedback</a>
@@ -23,8 +24,6 @@ export default function Footer(){
                         </li>
                     </ul>
                 </div>
-                <hr className="my-8 border-white/10" />
-                <span className="block text-center text-sm text-white/50">© 2021-{currentYear} <a href={links.QUALSU} className="transition-colors hover:text-white">Qualsu</a></span>
             </div>
         </footer>
     )
