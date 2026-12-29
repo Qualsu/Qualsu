@@ -14,6 +14,7 @@ export const links = {
     CODE_NOTTER: "https://code.notter.su",
     VOICY_DISCORD: "https://discord.com/invite/4ed6dbJZvZ",
     OMI: "https://omilang.fun",
+    GITHUB_OMI: "https://github.com/omilang/omi",
     QUALCLOUD: "https://cloud.qual.su",
     QUALAI: "https://ai.qual.su",
     QAI: "https://qai.qual.su",

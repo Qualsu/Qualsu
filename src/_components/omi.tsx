@@ -1,0 +1,34 @@
+import { images } from "../config/routing/images.route";
+import { links } from "../config/routing/links.route";
+import ProjectSection from "./project-section";
+import CodePreview from "./code-preview";
+
+const code = `func factorial(n: int): int
+    if n <= 1: return 1
+    return n * factorial(n - 1)
+end
+
+for i = 1 to 7
+    println(factorial(i))
+end`;
+
+export default function Omi() {
+    return (
+        <ProjectSection
+            id="omi"
+            title="Omi"
+            logo={images.LOGO.OMI}
+            description="Интерпретируемый язык программирования со встроенными тестами и линтером."
+            background="from-[#0f0a1e] to-[#1a1230]"
+            website={links.OMI}
+            websiteLabel="Cайт"
+            github={links.GITHUB_OMI}
+        >
+            <CodePreview file="example.omi" code={code}>
+                <pre className="-mt-[3em] w-1/2 self-end rounded-xl bg-[#09090f] p-6 text-green-300">
+                    {"$ omi run example.omi\n1\n2\n6\n24\n120\n720"}
+                </pre>
+            </CodePreview>
+        </ProjectSection>
+    );
+}
