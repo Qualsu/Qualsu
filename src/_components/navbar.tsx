@@ -47,7 +47,7 @@ export default function Navbar() {
     return (
         <>
             <header className="fixed inset-x-0 top-0 z-50">
-                <nav className="relative flex items-center justify-between gap-3 rounded-b-2xl bg-black/10 px-4 py-2 backdrop-blur-xl sm:px-7 lg:py-6">
+                <nav className="relative isolate flex items-center justify-between gap-3 px-4 py-2 before:pointer-events-none before:absolute before:inset-0 before:-z-10 before:rounded-b-2xl before:bg-black/10 before:backdrop-blur-xl sm:px-7 lg:py-6">
                     <a href={pages.ROOT}>
                         <img src={images.LOGO.QUALSU_TEXT} alt="Qualsu logo" className="h-6 sm:h-8" />
                     </a>
@@ -70,15 +70,16 @@ export default function Navbar() {
                         <ul
                             id="navbar-mobile"
                             hidden={openMenu !== 'mobile'}
-                            className="absolute inset-x-4 top-full mt-2 max-h-104 overflow-y-auto overscroll-contain rounded-2xl bg-[#191118] p-2 shadow-xl shadow-black/25 sm:inset-x-auto sm:right-7 sm:w-72 landscape:max-h-56"
+                            className="absolute inset-x-4 top-full mt-2 max-h-104 overflow-y-auto overscroll-contain rounded-2xl bg-black/10 p-2 shadow-xl shadow-black/25 backdrop-blur-xl sm:inset-x-auto sm:right-7 sm:w-72 landscape:max-h-56"
                         >
                             {sections.map(section => (
                                 <li key={section.href}>
                                     <a
                                         href={section.href}
                                         onClick={() => setOpenMenu(null)}
-                                        className="flex min-h-11 items-center rounded-xl px-4 text-base hover:bg-white/10 focus-visible:bg-white/10 focus-visible:outline-none"
+                                        className="flex min-h-11 items-center gap-3 rounded-xl px-4 text-base hover:bg-white/10 focus-visible:bg-white/10 focus-visible:outline-none"
                                     >
+                                        {'icon' in section && <img src={section.icon} alt="" className="size-6 shrink-0 rounded-md object-contain" />}
                                         {section.title}
                                     </a>
                                 </li>
@@ -107,7 +108,7 @@ export default function Navbar() {
                             <ul
                                 id="navbar-projects"
                                 hidden={openMenu !== 'projects'}
-                                className="absolute top-full left-1/2 mt-2 max-h-80 w-52 -translate-x-1/2 overflow-y-auto overscroll-contain rounded-2xl bg-[#191118] p-2 shadow-xl shadow-black/25"
+                                className="absolute top-full left-1/2 mt-2 max-h-80 w-52 -translate-x-1/2 overflow-y-auto overscroll-contain rounded-2xl bg-black/10 p-2 shadow-xl shadow-black/25 backdrop-blur-xl"
                             >
                                 {projects.map(project => (
                                     <li key={project.href}>
